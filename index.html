@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Explorers | Premium Travel Agency</title>
+    <meta name="description" content="Book your dream vacation with Global Explorers. Discover luxury tour packages, easy visa processing, and secure flight bookings.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="container">
+            <a href="#" class="logo">GLOBAL<span>EXPLORERS</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#packages">Destinations</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#booking">Bookings</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#booking" class="btn btn-gold">Book Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Explore the World With Confidence</h1>
+                <p>Discover breathtaking destinations, local cultures, and unforgettable memories. We plan, you travel.</p>
+                
+                <!-- Search Widget -->
+                <div class="search-widget">
+                    <div class="search-item">
+                        <label>From (Departure)</label>
+                        <select>
+                            <option value="karachi">Karachi, PK</option>
+                            <option value="lahore">Lahore, PK</option>
+                            <option value="islamabad">Islamabad, PK</option>
+                            <option value="dubai">Dubai, UAE</option>
+                        </select>
+                    </div>
+                    <div class="search-item">
+                        <label>To (Arrival)</label>
+                        <input type="text" placeholder="Where to?">
+                    </div>
+                    <div class="search-item">
+                        <label>Date</label>
+                        <input type="date">
+                    </div>
+                    <div class="search-item">
+                        <label>Passengers</label>
+                        <select>
+                            <option>1 Passenger</option>
+                            <option>2 Passengers</option>
+                            <option>3+ Passengers</option>
+                        </select>
+                    </div>
+                    <div class="search-btn-container">
+                        <button class="btn btn-gold"><i class="fas fa-search"></i> Search</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Packages Section -->
+    <section class="section-padding" id="packages">
+        <div class="container">
+            <div class="section-title">
+                <h2>Popular Tour Packages</h2>
+                <p>Curated destinations with premium services and best prices.</p>
+            </div>
+            
+            <div class="packages-grid">
+                <!-- Package 1: Dubai -->
+                <div class="package-card">
+                    <div class="package-img">
+                        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=600&q=80" alt="Dubai">
+                        <span class="package-badge">Trending</span>
+                    </div>
+                    <div class="package-info">
+                        <div class="package-dest">
+                            <span>Pakistan</span>
+                            <i class="fas fa-plane"></i>
+                            <span>Dubai, UAE</span>
+                        </div>
+                        <h3>Luxury Dubai Experience</h3>
+                        <div class="package-price">
+                            <span class="pkr-price">PKR 185,000</span>
+                            <span class="usd-price">$665</span>
+                        </div>
+                        <button class="btn btn-outline w-100" style="width: 100%;">Book This Trip</button>
+                    </div>
+                </div>
+
+                <!-- Package 2: Baku -->
+                <div class="package-card">
+                    <div class="package-img">
+                        <img src="https://images.unsplash.com/photo-1527359443443-84a18964b4b8?auto=format&fit=crop&w=600&q=80" alt="Baku">
+                        <span class="package-badge">Best Seller</span>
+                    </div>
+                    <div class="package-info">
+                        <div class="package-dest">
+                            <span>Pakistan</span>
+                            <i class="fas fa-plane"></i>
+                            <span>Baku, Azerbaijan</span>
+                        </div>
+                        <h3>Modern Baku Adventure</h3>
+                        <div class="package-price">
+                            <span class="pkr-price">PKR 145,000</span>
+                            <span class="usd-price">$520</span>
+                        </div>
+                        <button class="btn btn-outline w-100" style="width: 100%;">Book This Trip</button>
+                    </div>
+                </div>
+
+                <!-- Package 3: Hunza -->
+                <div class="package-card">
+                    <div class="package-img">
+                        <img src="https://images.unsplash.com/photo-1582236113942-0f7301c3494b?auto=format&fit=crop&w=600&q=80" alt="Hunza">
+                        <span class="package-badge">Local Gem</span>
+                    </div>
+                    <div class="package-info">
+                        <div class="package-dest">
+                            <span>Lahore/ISB</span>
+                            <i class="fas fa-bus"></i>
+                            <span>Hunza Valley, PK</span>
+                        </div>
+                        <h3>Paradise in Hunza</h3>
+                        <div class="package-price">
+                            <span class="pkr-price">PKR 65,000</span>
+                            <span class="usd-price">$235</span>
+                        </div>
+                        <button class="btn btn-outline w-100" style="width: 100%;">Book This Trip</button>
+                    </div>
+                </div>
+
+                <!-- Package 4: Istanbul -->
+                <div class="package-card">
+                    <div class="package-img">
+                        <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=600&q=80" alt="Istanbul">
+                        <span class="package-badge">Cultural</span>
+                    </div>
+                    <div class="package-info">
+                        <div class="package-dest">
+                            <span>Pakistan</span>
+                            <i class="fas fa-plane"></i>
+                            <span>Istanbul, Turkey</span>
+                        </div>
+                        <h3>Historic Istanbul Tour</h3>
+                        <div class="package-price">
+                            <span class="pkr-price">PKR 210,000</span>
+                            <span class="usd-price">$755</span>
+                        </div>
+                        <button class="btn btn-outline w-100" style="width: 100%;">Book This Trip</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section-padding services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Premium Services</h2>
+                <p>We provide end-to-end travel solutions for a hassle-free journey.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-headset"></i></div>
+                    <h3>24/7 Support</h3>
+                    <p>Our team is always available to assist you during your travels.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-passport"></i></div>
+                    <h3>Easy Visa</h3>
+                    <p>Hassle-free visa documentation and processing for all major countries.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-map-marked-alt"></i></div>
+                    <h3>Custom Plans</h3>
+                    <p>Tailor-made itineraries that fit your preferences and budget.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-hotel"></i></div>
+                    <h3>Luxury Stay</h3>
+                    <p>Handpicked 5-star hotels and premium transport for your comfort.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3>Secure Pay</h3>
+                    <p>Multiple secure payment methods including online banking and credit cards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Interface (Flight Schedules) -->
+    <section class="section-padding booking-interface" id="booking">
+        <div class="container">
+            <div class="section-title">
+                <h2>Live Flight Schedules</h2>
+                <p>Check available flights and book your tickets instantly.</p>
+            </div>
+            
+            <table class="flight-table">
+                <thead>
+                    <tr>
+                        <th>Airline</th>
+                        <th>From</th>
+                        <th>To</th>
+                        <th>Departure</th>
+                        <th>Arrival</th>
+                        <th>Price</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="airline-info">
+                                <i class="fas fa-plane-departure"></i> Emirates
+                            </div>
+                        </td>
+                        <td>Karachi (KHI)</td>
+                        <td>Dubai (DXB)</td>
+                        <td>10:30 AM</td>
+                        <td>12:15 PM</td>
+                        <td>$340</td>
+                        <td><button class="btn btn-gold btn-sm" style="padding: 8px 15px; font-size: 12px;">Select</button></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="airline-info">
+                                <i class="fas fa-plane-departure"></i> Qatar Airways
+                            </div>
+                        </td>
+                        <td>Lahore (LHE)</td>
+                        <td>Istanbul (IST)</td>
+                        <td>03:45 PM</td>
+                        <td>08:20 PM</td>
+                        <td>$580</td>
+                        <td><button class="btn btn-gold btn-sm" style="padding: 8px 15px; font-size: 12px;">Select</button></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="airline-info">
+                                <i class="fas fa-plane-departure"></i> Turkish Airlines
+                            </div>
+                        </td>
+                        <td>Islamabad (ISB)</td>
+                        <td>Baku (GYD)</td>
+                        <td>01:20 AM</td>
+                        <td>05:10 AM</td>
+                        <td>$420</td>
+                        <td><button class="btn btn-gold btn-sm" style="padding: 8px 15px; font-size: 12px;">Select</button></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="airline-info">
+                                <i class="fas fa-plane-departure"></i> PIA
+                            </div>
+                        </td>
+                        <td>Karachi (KHI)</td>
+                        <td>Gilgit (GIL)</td>
+                        <td>07:00 AM</td>
+                        <td>08:30 AM</td>
+                        <td>$120</td>
+                        <td><button class="btn btn-gold btn-sm" style="padding: 8px 15px; font-size: 12px;">Select</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Travelers Say</h2>
+                <p>Real stories from our happy customers across the globe.</p>
+            </div>
+            
+            <div class="testimonial-slider">
+                <div class="testimonial-container" id="testimonialContainer">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-item">
+                        <img src="https://i.pravatar.cc/150?u=1" alt="User 1">
+                        <p>"The Dubai trip was absolutely flawless. The itinerary was well-planned and the hotel was amazing. Highly recommended!"</p>
+                        <h4>Ali Khan</h4>
+                        <span>Karachi, Pakistan</span>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="testimonial-item">
+                        <img src="https://i.pravatar.cc/150?u=2" alt="User 2">
+                        <p>"Baku was a dream come true. Global Explorers handled my visa in just 3 days. Excellent customer support!"</p>
+                        <h4>Sara Ahmed</h4>
+                        <span>Lahore, Pakistan</span>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="testimonial-item">
+                        <img src="https://i.pravatar.cc/150?u=3" alt="User 3">
+                        <p>"Best travel agency for local trips too. Our Hunza group tour was safe, fun, and very affordable."</p>
+                        <h4>Zeeshan Sheikh</h4>
+                        <span>Islamabad, Pakistan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo">GLOBAL<span>EXPLORERS</span></a>
+                    <p style="margin-top: 20px; color: rgba(255,255,255,0.7);">Your trusted partner for global adventures. We provide the best travel experiences with a touch of luxury.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#packages">Tour Packages</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#booking">Flight Booking</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-phone"></i> +92 300 1234567</li>
+                        <li><i class="fas fa-envelope"></i> info@globalexplorers.com</li>
+                        <li><i class="fas fa-location-dot"></i> DHA Phase 6, Karachi, Pakistan</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get special offers and travel updates.</p>
+                    <div class="newsletter-box">
+                        <input type="email" placeholder="Your Email">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Global Explorers Travel Agency. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
